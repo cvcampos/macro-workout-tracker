@@ -2,11 +2,11 @@ myMacroApp: Macro Tracker
 
 A mobile app for logging meals and tracking daily calories and macronutrients (protein, carbs, and fat), built with React Native and Expo.
 
-Daily log with macro totals Building a meal from food components Browsing previous days
+Daily log with macro totals, inspired by myFitnessPal. 
 
 Overview
 
-I've always been passionate about fitness and nutrition, and I built this app to make daily macro tracking quick and simple. Each meal is built from individual foods, so you can log exactly what you ate, and the app totals calories, protein, carbs, and fat for the day. A date strip lets you look back at previous days, and everything is saved on the device so your history is there when you reopen the app.
+I've always been passionate about fitness and nutrition, and I built this app to make daily macro tracking quick and simple. After being a user of other food tracking apps, I found what features I liked, incorporate them in my app, and improve the features I didn't like. Each meal is built from individual foods, so you can log exactly what you ate, and the app totals calories, protein, carbs, and fat for the day. The use of A.I is to make the tracking easier on days where you don't have time to fully log each ingredient. A date strip lets you look back at previous days, and everything is saved on the device so your history is there when you reopen the app.
 
 Features
 Daily macro summary: running totals of calories, protein, carbs, and fat for the selected day
