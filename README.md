@@ -52,6 +52,7 @@ Project Structure
 │   └── MealCard.js             # Displays a logged meal
 └── utils/
     └── dates.js                # Date helpers (todayString, buildDateRange)
+	
 What I Learned
 Structuring app state around a date-keyed object so each day's data stays separate and easy to update
 Persisting data on-device with AsyncStorage, including loading on startup and saving on every change
