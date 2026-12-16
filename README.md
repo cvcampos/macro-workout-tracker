@@ -88,5 +88,4 @@ Then scan the QR code with Expo Go, or press `i` for the iOS simulator or `a` fo
 
 ## Author
 
-**[Your Name]**, Master's student in Data Analytics and AI at [University]
-[LinkedIn](https://www.linkedin.com/in/YOUR-PROFILE) | [GitHub](https://github.com/YOUR-USERNAME)
+**Camille Campos**, Master's student in Data Analytics and AI at Nova Southeastern University
